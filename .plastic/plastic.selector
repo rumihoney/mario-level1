@@ -1,0 +1,4 @@
+repository "Mario Levels@rumihoney@cloud"
+  path "/"
+    br "/main"
+    co "/main"

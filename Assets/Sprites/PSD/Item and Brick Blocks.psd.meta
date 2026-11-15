@@ -1,0 +1,6292 @@
+fileFormatVersion: 2
+guid: e8b21fdd216c8c54c9f4d84fa0f74d37
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3362377817109015375
+    second: Item and Brick Blocks_0
+  - first:
+      213: 2882824028914345914
+    second: Item and Brick Blocks_1
+  - first:
+      213: 798683950230004909
+    second: Item and Brick Blocks_2
+  - first:
+      213: 7144642905615291250
+    second: Item and Brick Blocks_3
+  - first:
+      213: 8672460215593545328
+    second: Item and Brick Blocks_4
+  - first:
+      213: -7179293920847216888
+    second: Item and Brick Blocks_5
+  - first:
+      213: -6913244777769508685
+    second: Item and Brick Blocks_6
+  - first:
+      213: 4356638502421757526
+    second: Item and Brick Blocks_7
+  - first:
+      213: 3717653432941269286
+    second: Item and Brick Blocks_8
+  - first:
+      213: -1713919740458875494
+    second: Item and Brick Blocks_9
+  - first:
+      213: 347872663942430436
+    second: Item and Brick Blocks_10
+  - first:
+      213: -6307430611581426206
+    second: Item and Brick Blocks_11
+  - first:
+      213: -8192246986978293640
+    second: Item and Brick Blocks_12
+  - first:
+      213: 8041559732859766787
+    second: Item and Brick Blocks_13
+  - first:
+      213: 4677320995284136734
+    second: Item and Brick Blocks_14
+  - first:
+      213: -1602705246055195647
+    second: Item and Brick Blocks_15
+  - first:
+      213: -6791846175066601581
+    second: Item and Brick Blocks_16
+  - first:
+      213: -9012827781932519559
+    second: Item and Brick Blocks_17
+  - first:
+      213: 3302727920087788745
+    second: Item and Brick Blocks_18
+  - first:
+      213: 5410230483244706251
+    second: Item and Brick Blocks_19
+  - first:
+      213: 1922061527034805647
+    second: Item and Brick Blocks_20
+  - first:
+      213: -7387910031934626259
+    second: Item and Brick Blocks_21
+  - first:
+      213: -1035768827634609160
+    second: Item and Brick Blocks_22
+  - first:
+      213: 3172658123465139632
+    second: Item and Brick Blocks_23
+  - first:
+      213: -628922713265745688
+    second: Item and Brick Blocks_24
+  - first:
+      213: 2476989424580535804
+    second: Item and Brick Blocks_25
+  - first:
+      213: -534348060071811595
+    second: Item and Brick Blocks_26
+  - first:
+      213: 4292097744653286211
+    second: Item and Brick Blocks_27
+  - first:
+      213: 8076437393451981862
+    second: Item and Brick Blocks_28
+  - first:
+      213: -5026284411875620574
+    second: Item and Brick Blocks_29
+  - first:
+      213: 4465071686492809288
+    second: Item and Brick Blocks_30
+  - first:
+      213: -6873516330155442742
+    second: Item and Brick Blocks_31
+  - first:
+      213: 2275538088536278410
+    second: Item and Brick Blocks_32
+  - first:
+      213: -3897672282921788314
+    second: Item and Brick Blocks_33
+  - first:
+      213: -4448851068177972818
+    second: Item and Brick Blocks_34
+  - first:
+      213: -3911201043354302200
+    second: Item and Brick Blocks_35
+  - first:
+      213: -4262383887188300798
+    second: Item and Brick Blocks_36
+  - first:
+      213: 6946125151653489218
+    second: Item and Brick Blocks_37
+  - first:
+      213: -8671076635784309585
+    second: Item and Brick Blocks_38
+  - first:
+      213: -7618080823982457790
+    second: Item and Brick Blocks_39
+  - first:
+      213: 4595886982056607958
+    second: Item and Brick Blocks_40
+  - first:
+      213: -1600844881074772062
+    second: Item and Brick Blocks_41
+  - first:
+      213: 4403945709234527324
+    second: Item and Brick Blocks_42
+  - first:
+      213: -2518386687177098346
+    second: Item and Brick Blocks_43
+  - first:
+      213: -884365630559566205
+    second: Item and Brick Blocks_44
+  - first:
+      213: -2788822390801217142
+    second: Item and Brick Blocks_45
+  - first:
+      213: -4295461947493285355
+    second: Item and Brick Blocks_46
+  - first:
+      213: -492961578820033204
+    second: Item and Brick Blocks_47
+  - first:
+      213: -4253814992263192397
+    second: Item and Brick Blocks_48
+  - first:
+      213: -697994696419163772
+    second: Item and Brick Blocks_49
+  - first:
+      213: 1550260289022210392
+    second: Item and Brick Blocks_50
+  - first:
+      213: 7519326986576749051
+    second: Item and Brick Blocks_51
+  - first:
+      213: -9026103718835171705
+    second: Item and Brick Blocks_52
+  - first:
+      213: -8976767547769616279
+    second: Item and Brick Blocks_53
+  - first:
+      213: 4607818907372565399
+    second: Item and Brick Blocks_54
+  - first:
+      213: -4096947193657472008
+    second: Item and Brick Blocks_55
+  - first:
+      213: 7343798629869388579
+    second: Item and Brick Blocks_56
+  - first:
+      213: -2630617448633703236
+    second: Item and Brick Blocks_57
+  - first:
+      213: 2624984229769333865
+    second: Item and Brick Blocks_58
+  - first:
+      213: -6318977887868882374
+    second: Item and Brick Blocks_59
+  - first:
+      213: -1062047043324031535
+    second: Item and Brick Blocks_60
+  - first:
+      213: 3360962238966553425
+    second: Item and Brick Blocks_61
+  - first:
+      213: 1397818552767925833
+    second: Item and Brick Blocks_62
+  - first:
+      213: -3231773242929149907
+    second: Item and Brick Blocks_63
+  - first:
+      213: -5439360442039406573
+    second: Item and Brick Blocks_64
+  - first:
+      213: 4225091672100257451
+    second: Item and Brick Blocks_65
+  - first:
+      213: 5486970150068009919
+    second: Item and Brick Blocks_66
+  - first:
+      213: 6567546749941635441
+    second: Item and Brick Blocks_67
+  - first:
+      213: -8506913756521214154
+    second: Item and Brick Blocks_68
+  - first:
+      213: -6786605126431103722
+    second: Item and Brick Blocks_69
+  - first:
+      213: -3169368975818362685
+    second: Item and Brick Blocks_70
+  - first:
+      213: -4721031306037507842
+    second: Item and Brick Blocks_71
+  - first:
+      213: 6257692731726994239
+    second: Item and Brick Blocks_72
+  - first:
+      213: -2522338146779732893
+    second: Item and Brick Blocks_73
+  - first:
+      213: -5632241387940943455
+    second: Item and Brick Blocks_74
+  - first:
+      213: -6999330239554556504
+    second: Item and Brick Blocks_75
+  - first:
+      213: -7001398377459700139
+    second: Item and Brick Blocks_76
+  - first:
+      213: 3828049568059894504
+    second: Item and Brick Blocks_77
+  - first:
+      213: 4706230544707723253
+    second: Item and Brick Blocks_78
+  - first:
+      213: 8136337048395625101
+    second: Item and Brick Blocks_79
+  - first:
+      213: -3544212004756328513
+    second: Item and Brick Blocks_80
+  - first:
+      213: 5125064942171521983
+    second: Item and Brick Blocks_81
+  - first:
+      213: 6592229073888565368
+    second: Item and Brick Blocks_82
+  - first:
+      213: 19156075489896609
+    second: Item and Brick Blocks_83
+  - first:
+      213: -7055998558060911184
+    second: Item and Brick Blocks_84
+  - first:
+      213: -6799914558769780748
+    second: Item and Brick Blocks_85
+  - first:
+      213: 6062085488802848547
+    second: Item and Brick Blocks_86
+  - first:
+      213: 4651901776741985179
+    second: Item and Brick Blocks_87
+  - first:
+      213: -1314585286963718039
+    second: Item and Brick Blocks_88
+  - first:
+      213: 4438228625775327027
+    second: Item and Brick Blocks_89
+  - first:
+      213: -7036655535036365330
+    second: Item and Brick Blocks_90
+  - first:
+      213: -7085821954127702795
+    second: Item and Brick Blocks_91
+  - first:
+      213: -2426982403475267004
+    second: Item and Brick Blocks_92
+  - first:
+      213: 8697782808126738820
+    second: Item and Brick Blocks_93
+  - first:
+      213: 4037184786889651872
+    second: Item and Brick Blocks_94
+  - first:
+      213: 2014712759707330788
+    second: Item and Brick Blocks_95
+  - first:
+      213: -2425126639130826247
+    second: Item and Brick Blocks_96
+  - first:
+      213: -5729999032973201162
+    second: Item and Brick Blocks_97
+  - first:
+      213: -5040256133870152692
+    second: Item and Brick Blocks_98
+  - first:
+      213: 4955673000778710325
+    second: Item and Brick Blocks_99
+  - first:
+      213: 6758657171930133816
+    second: Item and Brick Blocks_100
+  - first:
+      213: 282333350957073129
+    second: Item and Brick Blocks_101
+  - first:
+      213: 4882044351488506022
+    second: Item and Brick Blocks_102
+  - first:
+      213: -7509595844341942145
+    second: Item and Brick Blocks_103
+  - first:
+      213: -469479121515314274
+    second: Item and Brick Blocks_104
+  - first:
+      213: 4962615965004402601
+    second: Item and Brick Blocks_105
+  - first:
+      213: 4184867940516075366
+    second: Item and Brick Blocks_106
+  - first:
+      213: 2185762724607184742
+    second: Item and Brick Blocks_107
+  - first:
+      213: -7082978583241647014
+    second: Item and Brick Blocks_108
+  - first:
+      213: -4306474500785369022
+    second: Item and Brick Blocks_109
+  - first:
+      213: -8385740053420759349
+    second: Item and Brick Blocks_110
+  - first:
+      213: -7404375055961339643
+    second: Item and Brick Blocks_111
+  - first:
+      213: 7026790156270482202
+    second: Item and Brick Blocks_112
+  - first:
+      213: -6238625011295930173
+    second: Item and Brick Blocks_113
+  - first:
+      213: 3858415898225819274
+    second: Item and Brick Blocks_114
+  - first:
+      213: -941281639183458146
+    second: Item and Brick Blocks_115
+  - first:
+      213: 3835116319417770466
+    second: Item and Brick Blocks_116
+  - first:
+      213: 6138862515059091870
+    second: Item and Brick Blocks_117
+  - first:
+      213: -3662643497776575189
+    second: Item and Brick Blocks_118
+  - first:
+      213: 1892426855666018908
+    second: Item and Brick Blocks_119
+  - first:
+      213: -7847730783561231983
+    second: Item and Brick Blocks_120
+  - first:
+      213: 7475594292090801930
+    second: Item and Brick Blocks_121
+  - first:
+      213: 7297919961883308356
+    second: Item and Brick Blocks_122
+  - first:
+      213: -5350021782206156132
+    second: Item and Brick Blocks_123
+  - first:
+      213: 3229287758856708938
+    second: Item and Brick Blocks_124
+  - first:
+      213: 8358305774984470073
+    second: Item and Brick Blocks_125
+  - first:
+      213: -2691496852375003357
+    second: Item and Brick Blocks_126
+  - first:
+      213: 5007749734206348952
+    second: Item and Brick Blocks_127
+  - first:
+      213: -1740657049425371773
+    second: Item and Brick Blocks_128
+  - first:
+      213: -4540351780079218934
+    second: Item and Brick Blocks_129
+  - first:
+      213: 3848311861516573749
+    second: Item and Brick Blocks_130
+  - first:
+      213: 303188444940257875
+    second: Item and Brick Blocks_131
+  - first:
+      213: 164699244673210417
+    second: Item and Brick Blocks_132
+  - first:
+      213: 7417824869120469091
+    second: Item and Brick Blocks_133
+  - first:
+      213: 8216767305781082250
+    second: Item and Brick Blocks_134
+  - first:
+      213: 1663374899712183311
+    second: Item and Brick Blocks_135
+  - first:
+      213: 8696365761235794701
+    second: Item and Brick Blocks_136
+  - first:
+      213: -125985785018537759
+    second: Item and Brick Blocks_137
+  - first:
+      213: -121486796277803304
+    second: Item and Brick Blocks_138
+  - first:
+      213: -5999508691789214386
+    second: Item and Brick Blocks_139
+  - first:
+      213: 4326494156988360521
+    second: Item and Brick Blocks_140
+  - first:
+      213: -8243616297976654042
+    second: Item and Brick Blocks_141
+  - first:
+      213: -4558585324891769400
+    second: Item and Brick Blocks_142
+  - first:
+      213: -4577187371073766743
+    second: Item and Brick Blocks_143
+  - first:
+      213: 6663757152204697668
+    second: Item and Brick Blocks_144
+  - first:
+      213: -3270493969880588372
+    second: Item and Brick Blocks_145
+  - first:
+      213: 584694219911970528
+    second: Item and Brick Blocks_146
+  - first:
+      213: -2906629321755473310
+    second: Item and Brick Blocks_147
+  - first:
+      213: 150853260392684735
+    second: Item and Brick Blocks_148
+  - first:
+      213: 8306848459929821411
+    second: Item and Brick Blocks_149
+  - first:
+      213: -724815255107207667
+    second: Item and Brick Blocks_150
+  - first:
+      213: 3672377441670626779
+    second: Item and Brick Blocks_151
+  - first:
+      213: -8789555351635442000
+    second: Item and Brick Blocks_152
+  - first:
+      213: 2060853746387531079
+    second: Item and Brick Blocks_153
+  - first:
+      213: -8158926544269113094
+    second: Item and Brick Blocks_154
+  - first:
+      213: -3548182169496896507
+    second: Item and Brick Blocks_155
+  - first:
+      213: 3203339907150937555
+    second: Item and Brick Blocks_156
+  - first:
+      213: 3481783506719102336
+    second: Item and Brick Blocks_157
+  - first:
+      213: 2847138102138238320
+    second: Item and Brick Blocks_158
+  - first:
+      213: 3760272284468223510
+    second: Item and Brick Blocks_159
+  - first:
+      213: 3906557282207976819
+    second: Item and Brick Blocks_160
+  - first:
+      213: 2639296657026521391
+    second: Item and Brick Blocks_161
+  - first:
+      213: 3470047509912013939
+    second: Item and Brick Blocks_162
+  - first:
+      213: 6469285610877479792
+    second: Item and Brick Blocks_163
+  - first:
+      213: 5395482755853316522
+    second: Item and Brick Blocks_164
+  - first:
+      213: -7158777732739704649
+    second: Item and Brick Blocks_165
+  - first:
+      213: -7265494673371784973
+    second: Item and Brick Blocks_166
+  - first:
+      213: 8149983766322243904
+    second: Item and Brick Blocks_167
+  - first:
+      213: 1965477380420983563
+    second: Item and Brick Blocks_168
+  - first:
+      213: -2664652555054486539
+    second: Item and Brick Blocks_169
+  - first:
+      213: 231010928780905113
+    second: Item and Brick Blocks_170
+  - first:
+      213: 78396670600699376
+    second: Item and Brick Blocks_171
+  - first:
+      213: 824966697213282479
+    second: Item and Brick Blocks_172
+  - first:
+      213: -4341174701729217383
+    second: Item and Brick Blocks_173
+  - first:
+      213: 3062232554603866194
+    second: Item and Brick Blocks_174
+  - first:
+      213: -8029642669872469023
+    second: Item and Brick Blocks_175
+  - first:
+      213: -7713719118855229466
+    second: Item and Brick Blocks_176
+  - first:
+      213: -4903194079282763205
+    second: Item and Brick Blocks_177
+  - first:
+      213: 7329165745097909117
+    second: Item and Brick Blocks_178
+  - first:
+      213: 8945319642410036451
+    second: Item and Brick Blocks_179
+  - first:
+      213: -16653521060034263
+    second: Item and Brick Blocks_180
+  - first:
+      213: -4959969259407816471
+    second: Item and Brick Blocks_181
+  - first:
+      213: -2332883454071185019
+    second: Item and Brick Blocks_182
+  - first:
+      213: -3082924499966980725
+    second: Item and Brick Blocks_183
+  - first:
+      213: 1178907692450288059
+    second: Item and Brick Blocks_184
+  - first:
+      213: 7430891085649669512
+    second: Item and Brick Blocks_185
+  - first:
+      213: 7836988048296547397
+    second: Item and Brick Blocks_186
+  - first:
+      213: -8902672831224037681
+    second: Item and Brick Blocks_187
+  - first:
+      213: -4314050526361205888
+    second: Item and Brick Blocks_188
+  - first:
+      213: -153453575811474982
+    second: Item and Brick Blocks_189
+  - first:
+      213: -6750014925004443221
+    second: Item and Brick Blocks_190
+  - first:
+      213: -7433479316508533533
+    second: Item and Brick Blocks_191
+  - first:
+      213: -4923234077953915616
+    second: Item and Brick Blocks_192
+  - first:
+      213: -4949656873701608348
+    second: Item and Brick Blocks_193
+  - first:
+      213: 36138199177438651
+    second: Item and Brick Blocks_194
+  - first:
+      213: 4438114307739630803
+    second: Item and Brick Blocks_195
+  - first:
+      213: -2272743372138192364
+    second: Item and Brick Blocks_196
+  - first:
+      213: 5629522670497566633
+    second: Item and Brick Blocks_197
+  - first:
+      213: -4074974247132816905
+    second: Item and Brick Blocks_198
+  - first:
+      213: -4420378091470042692
+    second: Item and Brick Blocks_199
+  - first:
+      213: 7738523088076090118
+    second: Item and Brick Blocks_200
+  - first:
+      213: -7204601368814423666
+    second: Item and Brick Blocks_201
+  - first:
+      213: 8347557605366164362
+    second: Item and Brick Blocks_202
+  - first:
+      213: -1580580817804036425
+    second: Item and Brick Blocks_203
+  - first:
+      213: 5965988201894495927
+    second: Item and Brick Blocks_204
+  - first:
+      213: 5785064490680186184
+    second: Item and Brick Blocks_205
+  - first:
+      213: 7664658259874175140
+    second: Item and Brick Blocks_206
+  - first:
+      213: 2055543321835533690
+    second: Item and Brick Blocks_207
+  - first:
+      213: 1467634198364549318
+    second: Item and Brick Blocks_208
+  - first:
+      213: -3591744734982997282
+    second: Item and Brick Blocks_209
+  - first:
+      213: 5255874480615360613
+    second: Item and Brick Blocks_210
+  - first:
+      213: -3484586536916488946
+    second: Item and Brick Blocks_211
+  - first:
+      213: 8608325976102936121
+    second: Item and Brick Blocks_212
+  - first:
+      213: -1529042579298276944
+    second: Item and Brick Blocks_213
+  - first:
+      213: -77689373615031330
+    second: Item and Brick Blocks_214
+  - first:
+      213: 6197833513625007596
+    second: Item and Brick Blocks_215
+  - first:
+      213: 5137806192443129162
+    second: Item and Brick Blocks_216
+  - first:
+      213: -7100376151544785365
+    second: Item and Brick Blocks_217
+  - first:
+      213: -4663093746077910299
+    second: Item and Brick Blocks_218
+  - first:
+      213: -5296647519551549114
+    second: Item and Brick Blocks_219
+  - first:
+      213: -6409668529169093098
+    second: Item and Brick Blocks_220
+  - first:
+      213: -2070427672245154970
+    second: Item and Brick Blocks_221
+  - first:
+      213: -276298053576771514
+    second: Item and Brick Blocks_222
+  - first:
+      213: 3344180340488585769
+    second: Item and Brick Blocks_223
+  - first:
+      213: -5232661693342989081
+    second: Item and Brick Blocks_224
+  - first:
+      213: 2042591242038797661
+    second: Item and Brick Blocks_225
+  - first:
+      213: -4959796074055457082
+    second: Item and Brick Blocks_226
+  - first:
+      213: 7762235829907105756
+    second: Item and Brick Blocks_227
+  - first:
+      213: -7437172070027650841
+    second: Item and Brick Blocks_228
+  - first:
+      213: 4406344232792201435
+    second: Item and Brick Blocks_229
+  - first:
+      213: -3330297322068990034
+    second: Item and Brick Blocks_230
+  - first:
+      213: 7194123542316498861
+    second: Item and Brick Blocks_231
+  - first:
+      213: -5641076595180224468
+    second: Item and Brick Blocks_232
+  - first:
+      213: -127333704792782480
+    second: Item and Brick Blocks_233
+  - first:
+      213: 5052312269377493901
+    second: Item and Brick Blocks_234
+  - first:
+      213: -8872911474587549031
+    second: Item and Brick Blocks_235
+  - first:
+      213: 757862311400426589
+    second: Item and Brick Blocks_236
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Item and Brick Blocks_0
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 239
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4baf6d5fc099ae20800000000000000
+      internalID: 3362377817109015375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_1
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 239
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab766613e29d10820800000000000000
+      internalID: 2882824028914345914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_2
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 239
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da4e34532de751b00800000000000000
+      internalID: 798683950230004909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_3
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 239
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 273d6346eded62360800000000000000
+      internalID: 7144642905615291250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_4
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 239
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07e292f0e94ca5870800000000000000
+      internalID: 8672460215593545328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_5
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 239
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80fb7cd67360e5c90800000000000000
+      internalID: -7179293920847216888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_6
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 239
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b069b7a0883f00a0800000000000000
+      internalID: -6913244777769508685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_7
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 239
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e73afa2a3e57c30800000000000000
+      internalID: 4356638502421757526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_8
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 239
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 621d97ca912c79330800000000000000
+      internalID: 3717653432941269286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_9
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 239
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a954b68a31fe638e0800000000000000
+      internalID: -1713919740458875494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_10
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 239
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ee7b514854e3d400800000000000000
+      internalID: 347872663942430436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_11
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 239
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e5a347e6418778a0800000000000000
+      internalID: -6307430611581426206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_12
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 239
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87805ec05ca4f4e80800000000000000
+      internalID: -8192246986978293640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_13
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 239
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 308013598fb599f60800000000000000
+      internalID: 8041559732859766787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_14
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 239
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e133368e9ae29e040800000000000000
+      internalID: 4677320995284136734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_15
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 239
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c9939f11c02c9e0800000000000000
+      internalID: -1602705246055195647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_16
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 239
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3974f0673e38eb1a0800000000000000
+      internalID: -6791846175066601581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_17
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 239
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97fe32462e00ce280800000000000000
+      internalID: -9012827781932519559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_18
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 239
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cce8927b85a5dd20800000000000000
+      internalID: 3302727920087788745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_19
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 239
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc96acab5fff41b40800000000000000
+      internalID: 5410230483244706251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_20
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 239
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8dba5b76c88caa10800000000000000
+      internalID: 1922061527034805647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_21
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 222
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26edf108fed87990800000000000000
+      internalID: -7387910031934626259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_22
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 222
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f39a6f2db530a1f0800000000000000
+      internalID: -1035768827634609160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_23
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 222
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b5a5eaf0cb870c20800000000000000
+      internalID: 3172658123465139632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_24
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 222
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e0de9cdf1e9547f0800000000000000
+      internalID: -628922713265745688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_25
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 222
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf5a58c02c8006220800000000000000
+      internalID: 2476989424580535804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_26
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 222
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f5200d354d9598f0800000000000000
+      internalID: -534348060071811595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_27
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 222
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34b70538828909b30800000000000000
+      internalID: 4292097744653286211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_28
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 222
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62c136fb405451070800000000000000
+      internalID: 8076437393451981862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_29
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 223
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 229021235fc0f3ab0800000000000000
+      internalID: -5026284411875620574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_30
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 222
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848ee0aba0f17fd30800000000000000
+      internalID: 4465071686492809288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_31
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 222
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acdfc3fa05d5c90a0800000000000000
+      internalID: -6873516330155442742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_32
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 222
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a858310d5d5549f10800000000000000
+      internalID: 2275538088536278410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_33
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 222
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c9f8d95bfa8e9c0800000000000000
+      internalID: -3897672282921788314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_34
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 222
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea182a646818242c0800000000000000
+      internalID: -4448851068177972818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_35
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 220
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 809cabd9f5f98b9c0800000000000000
+      internalID: -3911201043354302200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_36
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 222
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ceacb0078f8d4c0800000000000000
+      internalID: -4262383887188300798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_37
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 222
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a66b5f508956060800000000000000
+      internalID: 6946125151653489218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_38
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 222
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa413e7bdb52aa780800000000000000
+      internalID: -8671076635784309585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_39
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 222
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c7f485ad3274690800000000000000
+      internalID: -7618080823982457790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_40
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 222
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d083513cded7cf30800000000000000
+      internalID: 4595886982056607958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_41
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 223
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a72903ff08a8c9e0800000000000000
+      internalID: -1600844881074772062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_42
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 222
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c97091a45fd1d30800000000000000
+      internalID: 4403945709234527324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_43
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 222
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69b7cb7a6a4ec0dd0800000000000000
+      internalID: -2518386687177098346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_44
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 222
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 386cee2052a1ab3f0800000000000000
+      internalID: -884365630559566205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_45
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 222
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8943a6bfcc1c49d0800000000000000
+      internalID: -2788822390801217142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_46
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 222
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5128479fd147364c0800000000000000
+      internalID: -4295461947493285355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_47
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 222
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c45248e4e06a829f0800000000000000
+      internalID: -492961578820033204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_48
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 222
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b0ebed5dc967f4c0800000000000000
+      internalID: -4253814992263192397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_49
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 222
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48144d095893056f0800000000000000
+      internalID: -697994696419163772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_50
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 223
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 851309ce481a38510800000000000000
+      internalID: 1550260289022210392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_51
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 222
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf16ae02e040a5860800000000000000
+      internalID: 7519326986576749051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_52
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 222
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78e4ff47d76dcb280800000000000000
+      internalID: -9026103718835171705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_53
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 222
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96800fbe97d1c6380800000000000000
+      internalID: -8976767547769616279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_54
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 222
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 793354b02e242ff30800000000000000
+      internalID: 4607818907372565399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_55
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 222
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fb4382eb38b427c0800000000000000
+      internalID: -4096947193657472008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_56
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 220
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3238d5bd1f96ae560800000000000000
+      internalID: 7343798629869388579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_57
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 222
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb46e3a3e5b2e7bd0800000000000000
+      internalID: -2630617448633703236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_58
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 222
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c476ccf31dd6420800000000000000
+      internalID: 2624984229769333865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_59
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 222
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32f602271b7e48a0800000000000000
+      internalID: -6318977887868882374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_60
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 222
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ddcaef47d9d241f0800000000000000
+      internalID: -1062047043324031535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_61
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 222
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15b5a15695984ae20800000000000000
+      internalID: 3360962238966553425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_62
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 223
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ece2a519c066310800000000000000
+      internalID: 1397818552767925833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_63
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 209
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d288894bb5f6623d0800000000000000
+      internalID: -3231773242929149907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_64
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 209
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 310fde63f728384b0800000000000000
+      internalID: -5439360442039406573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_65
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 209
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae3ff28d7a82aa30800000000000000
+      internalID: 4225091672100257451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_66
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 209
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbbb9ffb742a52c40800000000000000
+      internalID: 5486970150068009919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_67
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 209
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 179da0409fc942b50800000000000000
+      internalID: 6567546749941635441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_68
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 209
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63f4baf820f51f980800000000000000
+      internalID: -8506913756521214154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_69
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 209
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 615aa30389221d1a0800000000000000
+      internalID: -6786605126431103722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_70
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 209
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c0f33265b32404d0800000000000000
+      internalID: -3169368975818362685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_71
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 209
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef8c22e4a078b7eb0800000000000000
+      internalID: -4721031306037507842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_72
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 209
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b9124826ac7d650800000000000000
+      internalID: 6257692731726994239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_73
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 209
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 364e6c5c1dadefcd0800000000000000
+      internalID: -2522338146779732893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_74
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 209
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a9e68e6c4246d1b0800000000000000
+      internalID: -5632241387940943455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_75
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 209
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ad63bd2b326dde90800000000000000
+      internalID: -6999330239554556504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_76
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 209
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55ea48c454906de90800000000000000
+      internalID: -7001398377459700139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_77
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 209
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea2ccedcc6ff1530800000000000000
+      internalID: 3828049568059894504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_78
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 209
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff9568eeb3ef4140800000000000000
+      internalID: 4706230544707723253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_79
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 209
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d82b876ff631ae070800000000000000
+      internalID: 8136337048395625101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_80
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 209
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbfe2dfa5fd60dec0800000000000000
+      internalID: -3544212004756328513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_81
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 209
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb301f04963ef1740800000000000000
+      internalID: 5125064942171521983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_82
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 209
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87851236a6d4c7b50800000000000000
+      internalID: 6592229073888565368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_83
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 209
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a8add2695e044000800000000000000
+      internalID: 19156075489896609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_84
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 209
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b56c1b12be041e90800000000000000
+      internalID: -7055998558060911184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_85
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 209
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f7258d7cb9d1a1a0800000000000000
+      internalID: -6799914558769780748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_86
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 209
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32fd42e32aad02450800000000000000
+      internalID: 6062085488802848547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_87
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 209
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9be6b4e400ee8040800000000000000
+      internalID: 4651901776741985179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_88
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 209
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 968929f75a7a1cde0800000000000000
+      internalID: -1314585286963718039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_89
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 209
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337fe4f9b61c79d30800000000000000
+      internalID: 4438228625775327027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_90
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 209
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee50f5b9217c85e90800000000000000
+      internalID: -7036655535036365330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_91
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 209
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f4dd8a997a1aad90800000000000000
+      internalID: -7085821954127702795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_92
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 209
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442abbcdc50a15ed0800000000000000
+      internalID: -2426982403475267004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_93
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 191
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 481d4e3916bb4b870800000000000000
+      internalID: 8697782808126738820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_94
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 191
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a63b2b7c26f60830800000000000000
+      internalID: 4037184786889651872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_95
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 194
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e86dce9492b5fb10800000000000000
+      internalID: 2014712759707330788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_96
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 188
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f9254bab28385ed0800000000000000
+      internalID: -2425126639130826247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_97
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 197
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f0fc440d34fa70b0800000000000000
+      internalID: -5729999032973201162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_98
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 187
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c049fab20c96d0ab0800000000000000
+      internalID: -5040256133870152692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_99
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 194
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53db862865616c440800000000000000
+      internalID: 4955673000778710325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_100
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 188
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 835ba8393e29bcd50800000000000000
+      internalID: 6758657171930133816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_101
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 197
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e2ca04dfac0be300800000000000000
+      internalID: 282333350957073129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_102
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 187
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a8bc24b87180c340800000000000000
+      internalID: 4882044351488506022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_103
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 181
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f78bf3bfd5e88c790800000000000000
+      internalID: -7509595844341942145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_104
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 182
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e930e94f9331c79f0800000000000000
+      internalID: -469479121515314274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_105
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 181
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af05c65de0ced440800000000000000
+      internalID: 4962615965004402601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_106
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 182
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66791623833a31a30800000000000000
+      internalID: 4184867940516075366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_107
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 181
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f408b0e93655e10800000000000000
+      internalID: 2185762724607184742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_108
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 182
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5c9e2a718434bd90800000000000000
+      internalID: -7082978583241647014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_109
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 180
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 240196a12445c34c0800000000000000
+      internalID: -4306474500785369022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_110
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 175
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc62719d9dddf9b80800000000000000
+      internalID: -8385740053420759349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_111
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 184
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50949addd106e3990800000000000000
+      internalID: -7404375055961339643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_112
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 181
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a13b6b7ea6c248160800000000000000
+      internalID: 7026790156270482202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_113
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 182
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c8b6da1b93fb69a0800000000000000
+      internalID: -6238625011295930173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_114
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 180
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e387111d8db8530800000000000000
+      internalID: 3858415898225819274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_115
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 175
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e906fd61655efe2f0800000000000000
+      internalID: -941281639183458146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_116
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 184
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e1233329f1193530800000000000000
+      internalID: 3835116319417770466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_117
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 170
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99ee0faeee913550800000000000000
+      internalID: 6138862515059091870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_118
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 174
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d0220f42dab2dc0800000000000000
+      internalID: -3662643497776575189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_119
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 170
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ae16fd230434a10800000000000000
+      internalID: 1892426855666018908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_120
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 174
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1915fe07e62471390800000000000000
+      internalID: -7847730783561231983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_121
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 171
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0f8209b665aeb760800000000000000
+      internalID: 7475594292090801930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_122
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 164
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 441794f0a8b674560800000000000000
+      internalID: 7297919961883308356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_123
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 173
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c92fff2e887e0c5b0800000000000000
+      internalID: -5350021782206156132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_124
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 174
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a43eb207b1cb0dc20800000000000000
+      internalID: 3229287758856708938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_125
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 171
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93e9b0271daaef370800000000000000
+      internalID: 8358305774984470073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_126
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 164
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f1b187fd1e5aad0800000000000000
+      internalID: -2691496852375003357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_127
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 173
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89e1d6fd9d91f7540800000000000000
+      internalID: 5007749734206348952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_128
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 174
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38d983dc2a1f7d7e0800000000000000
+      internalID: -1740657049425371773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_129
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 155
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0fc011ac1e6df0c0800000000000000
+      internalID: -4540351780079218934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_130
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 164
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53c1e92bf33f76530800000000000000
+      internalID: 3848311861516573749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_131
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 161
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35acaa8c844253400800000000000000
+      internalID: 303188444940257875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_132
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 155
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13895852711294200800000000000000
+      internalID: 164699244673210417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_133
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 164
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368ebf9ca6861f660800000000000000
+      internalID: 7417824869120469091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_134
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 161
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a88ff1f8452d70270800000000000000
+      internalID: 8216767305781082250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_135
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 155
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0c45a988ae751710800000000000000
+      internalID: 1663374899712183311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_136
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 165
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b3453a592bfa870800000000000000
+      internalID: 8696365761235794701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_137
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 165
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e8a8359898604ef0800000000000000
+      internalID: -125985785018537759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_138
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 153
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d616f60764605ef0800000000000000
+      internalID: -121486796277803304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_139
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 157
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d090fa1a67dbca0800000000000000
+      internalID: -5999508691789214386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_140
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 155
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9472816538bca0c30800000000000000
+      internalID: 4326494156988360521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_141
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 165
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6271b7e47aac89d80800000000000000
+      internalID: -8243616297976654042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_142
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 165
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c57487acc6acb0c0800000000000000
+      internalID: -4558585324891769400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_143
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 153
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa7eb446509a70c0800000000000000
+      internalID: -4577187371073766743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_144
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 157
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44031a6e2db6a7c50800000000000000
+      internalID: 6663757152204697668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_145
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 146
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cafd53def0fdc92d0800000000000000
+      internalID: -3270493969880588372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_146
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 154
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eeb3109b404d1800800000000000000
+      internalID: 584694219911970528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_147
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 146
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26ac707280499a7d0800000000000000
+      internalID: -2906629321755473310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_148
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 153
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbc5ae6bd30f71200800000000000000
+      internalID: 150853260392684735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_149
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 145
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e02e19a9aad74370800000000000000
+      internalID: 8306848459929821411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_150
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 146
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0efc8f9d50f0f5f0800000000000000
+      internalID: -724815255107207667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_151
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 154
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd7feb73d7e6f230800000000000000
+      internalID: 3672377441670626779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_152
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 146
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6c22c0af9350680800000000000000
+      internalID: -8789555351635442000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_153
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 153
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 745367f309f999c10800000000000000
+      internalID: 2060853746387531079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_154
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 145
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af8855c298ba5ce80800000000000000
+      internalID: -8158926544269113094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_155
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 146
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c33ccad1352cec0800000000000000
+      internalID: -3548182169496896507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_156
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 154
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd709c6cac847c20800000000000000
+      internalID: 3203339907150937555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_157
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 146
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0855ecee6a7c15030800000000000000
+      internalID: 3481783506719102336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_158
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 154
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 075fd64e401138720800000000000000
+      internalID: 2847138102138238320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_159
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 146
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e997e48bb2f2430800000000000000
+      internalID: 3760272284468223510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_160
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 153
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37dc8bc7621e63630800000000000000
+      internalID: 3906557282207976819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_161
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 145
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2911f2735aa0a420800000000000000
+      internalID: 2639296657026521391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_162
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 146
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37cc80e33d5182030800000000000000
+      internalID: 3470047509912013939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_163
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 154
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07be5e2ccf487c950800000000000000
+      internalID: 6469285610877479792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_164
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 146
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa1f16edafa90ea40800000000000000
+      internalID: 5395482755853316522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_165
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 154
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8d216b499e6ac90800000000000000
+      internalID: -7158777732739704649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_166
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 146
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f89e2cb617cb2b90800000000000000
+      internalID: -7265494673371784973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_167
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 153
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04966d41e0f8a1170800000000000000
+      internalID: 8149983766322243904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_168
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 145
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0bde029347c64b10800000000000000
+      internalID: 1965477380420983563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_169
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 146
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fbe32e7e90450bd0800000000000000
+      internalID: -2664652555054486539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_170
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 146
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a083d3737b43300800000000000000
+      internalID: 231010928780905113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_171
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 131
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fd5ab64b55861100800000000000000
+      internalID: 78396670600699376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_172
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 131
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa8ccea17ded27b00800000000000000
+      internalID: 824966697213282479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_173
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 131
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 994848bfb9c01c3c0800000000000000
+      internalID: -4341174701729217383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_174
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 131
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 258ecc4b84c3f7a20800000000000000
+      internalID: 3062232554603866194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_175
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 131
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ebaeecd88af09090800000000000000
+      internalID: -8029642669872469023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_176
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 131
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6efae77945d53f490800000000000000
+      internalID: -7713719118855229466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_177
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 131
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a6d8f86fa54fbb0800000000000000
+      internalID: -4903194079282763205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_178
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 79
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d73a580e96d66b560800000000000000
+      internalID: 7329165745097909117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_179
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 79
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ecac2802d8242c70800000000000000
+      internalID: 8945319642410036451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_180
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 79
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92905f8f5b5d4cff0800000000000000
+      internalID: -16653521060034263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_181
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 79
+        width: 81
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e8c324dc36aa2bb0800000000000000
+      internalID: -4959969259407816471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_182
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 115
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58163b1dbdeef9fd0800000000000000
+      internalID: -2332883454071185019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_183
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 115
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d8e1650804735d0800000000000000
+      internalID: -3082924499966980725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_184
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 115
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb19977dc425c5010800000000000000
+      internalID: 1178907692450288059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_185
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 115
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88de3c46214df1760800000000000000
+      internalID: 7430891085649669512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_186
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 115
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54492b79b1392cc60800000000000000
+      internalID: 7836988048296547397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_187
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 115
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcebe577a3a537480800000000000000
+      internalID: -8902672831224037681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_188
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 115
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 083472137e96124c0800000000000000
+      internalID: -4314050526361205888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_189
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 99
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad95e3c29c2deddf0800000000000000
+      internalID: -153453575811474982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_190
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 99
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba1768650312352a0800000000000000
+      internalID: -6750014925004443221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_191
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 99
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec9b4622f9f6d890800000000000000
+      internalID: -7433479316508533533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_192
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 99
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0258575c0b82dabb0800000000000000
+      internalID: -4923234077953915616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_193
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 99
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 464f1fa3c494f4bb0800000000000000
+      internalID: -4949656873701608348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_194
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 99
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb52bcc2083608000800000000000000
+      internalID: 36138199177438651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_195
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 99
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc3661e279579d30800000000000000
+      internalID: 4438114307739630803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_196
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 99
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412641ec1f79570e0800000000000000
+      internalID: -2272743372138192364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_197
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 99
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af0406da05102e40800000000000000
+      internalID: 5629522670497566633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_198
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 83
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f998ca2388c277c0800000000000000
+      internalID: -4074974247132816905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_199
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 83
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb94205cb89a7a2c0800000000000000
+      internalID: -4420378091470042692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_200
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 83
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60b2fe68fb1c46b60800000000000000
+      internalID: 7738523088076090118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_201
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 83
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e81f5870a3d140c90800000000000000
+      internalID: -7204601368814423666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_202
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 83
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8be5f13a6b78d370800000000000000
+      internalID: 8347557605366164362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_203
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 83
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b67ef7de16a01ae0800000000000000
+      internalID: -1580580817804036425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_204
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 83
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b6c71419a27bc250800000000000000
+      internalID: 5965988201894495927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_205
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 51
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 845f7b1f08da84050800000000000000
+      internalID: 5785064490680186184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_206
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 51
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a8509804165e5a60800000000000000
+      internalID: 7664658259874175140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_207
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 51
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a75fe6ea2c1c68c10800000000000000
+      internalID: 2055543321835533690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_208
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 51
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c0fbbd07851e5410800000000000000
+      internalID: 1467634198364549318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_209
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 51
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eda7573813f872ec0800000000000000
+      internalID: -3591744734982997282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_210
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 51
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5688e194efd90f840800000000000000
+      internalID: 5255874480615360613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_211
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 51
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0debfdb10344afc0800000000000000
+      internalID: -3484586536916488946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_212
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 0
+        width: 82
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93e126ccddae67770800000000000000
+      internalID: 8608325976102936121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_213
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 0
+        width: 81
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b9aa7610efb7cae0800000000000000
+      internalID: -1529042579298276944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_214
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 35
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb7ad22dedfbeef0800000000000000
+      internalID: -77689373615031330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_215
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 35
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce531ac3eb0230650800000000000000
+      internalID: 6197833513625007596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_216
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 35
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4dff51c2872d4740800000000000000
+      internalID: 5137806192443129162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_217
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 35
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2694837285667d90800000000000000
+      internalID: -7100376151544785365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_218
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 35
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ea3eaea1fc594fb0800000000000000
+      internalID: -4663093746077910299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_219
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 35
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6411da0d4278e76b0800000000000000
+      internalID: -5296647519551549114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_220
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 35
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e20eebe684c07a0800000000000000
+      internalID: -6409668529169093098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_221
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 19
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66b40be600d5443e0800000000000000
+      internalID: -2070427672245154970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_222
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 19
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648bc6852646a2cf0800000000000000
+      internalID: -276298053576771514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_223
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 19
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 922caab2d4ae86e20800000000000000
+      internalID: 3344180340488585769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_224
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 19
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e44f7ae9e9d167b0800000000000000
+      internalID: -5232661693342989081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_225
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 19
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d55eb0b99edb85c10800000000000000
+      internalID: 2042591242038797661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_226
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 19
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c62c8fafb34b2bb0800000000000000
+      internalID: -4959796074055457082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_227
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 19
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd72c687c5009bb60800000000000000
+      internalID: 7762235829907105756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_228
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 19
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e89b88f76bd9c890800000000000000
+      internalID: -7437172070027650841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_229
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 19
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd89ba1ebba762d30800000000000000
+      internalID: 4406344232792201435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_230
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 3
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea7a4a1fa3868c1d0800000000000000
+      internalID: -3330297322068990034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_231
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 3
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dafbc02ee39a6d360800000000000000
+      internalID: 7194123542316498861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_232
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 3
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c20438179bed6b1b0800000000000000
+      internalID: -5641076595180224468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_233
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 3
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07944ed8bae9b3ef0800000000000000
+      internalID: -127333704792782480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_234
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 3
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8bd79e9d3b6d1640800000000000000
+      internalID: 5052312269377493901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_235
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 3
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 992c8b946061dd480800000000000000
+      internalID: -8872911474587549031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Item and Brick Blocks_236
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 3
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5ccda3c1c7748a00800000000000000
+      internalID: 757862311400426589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Item and Brick Blocks_0: 3362377817109015375
+      Item and Brick Blocks_1: 2882824028914345914
+      Item and Brick Blocks_10: 347872663942430436
+      Item and Brick Blocks_100: 6758657171930133816
+      Item and Brick Blocks_101: 282333350957073129
+      Item and Brick Blocks_102: 4882044351488506022
+      Item and Brick Blocks_103: -7509595844341942145
+      Item and Brick Blocks_104: -469479121515314274
+      Item and Brick Blocks_105: 4962615965004402601
+      Item and Brick Blocks_106: 4184867940516075366
+      Item and Brick Blocks_107: 2185762724607184742
+      Item and Brick Blocks_108: -7082978583241647014
+      Item and Brick Blocks_109: -4306474500785369022
+      Item and Brick Blocks_11: -6307430611581426206
+      Item and Brick Blocks_110: -8385740053420759349
+      Item and Brick Blocks_111: -7404375055961339643
+      Item and Brick Blocks_112: 7026790156270482202
+      Item and Brick Blocks_113: -6238625011295930173
+      Item and Brick Blocks_114: 3858415898225819274
+      Item and Brick Blocks_115: -941281639183458146
+      Item and Brick Blocks_116: 3835116319417770466
+      Item and Brick Blocks_117: 6138862515059091870
+      Item and Brick Blocks_118: -3662643497776575189
+      Item and Brick Blocks_119: 1892426855666018908
+      Item and Brick Blocks_12: -8192246986978293640
+      Item and Brick Blocks_120: -7847730783561231983
+      Item and Brick Blocks_121: 7475594292090801930
+      Item and Brick Blocks_122: 7297919961883308356
+      Item and Brick Blocks_123: -5350021782206156132
+      Item and Brick Blocks_124: 3229287758856708938
+      Item and Brick Blocks_125: 8358305774984470073
+      Item and Brick Blocks_126: -2691496852375003357
+      Item and Brick Blocks_127: 5007749734206348952
+      Item and Brick Blocks_128: -1740657049425371773
+      Item and Brick Blocks_129: -4540351780079218934
+      Item and Brick Blocks_13: 8041559732859766787
+      Item and Brick Blocks_130: 3848311861516573749
+      Item and Brick Blocks_131: 303188444940257875
+      Item and Brick Blocks_132: 164699244673210417
+      Item and Brick Blocks_133: 7417824869120469091
+      Item and Brick Blocks_134: 8216767305781082250
+      Item and Brick Blocks_135: 1663374899712183311
+      Item and Brick Blocks_136: 8696365761235794701
+      Item and Brick Blocks_137: -125985785018537759
+      Item and Brick Blocks_138: -121486796277803304
+      Item and Brick Blocks_139: -5999508691789214386
+      Item and Brick Blocks_14: 4677320995284136734
+      Item and Brick Blocks_140: 4326494156988360521
+      Item and Brick Blocks_141: -8243616297976654042
+      Item and Brick Blocks_142: -4558585324891769400
+      Item and Brick Blocks_143: -4577187371073766743
+      Item and Brick Blocks_144: 6663757152204697668
+      Item and Brick Blocks_145: -3270493969880588372
+      Item and Brick Blocks_146: 584694219911970528
+      Item and Brick Blocks_147: -2906629321755473310
+      Item and Brick Blocks_148: 150853260392684735
+      Item and Brick Blocks_149: 8306848459929821411
+      Item and Brick Blocks_15: -1602705246055195647
+      Item and Brick Blocks_150: -724815255107207667
+      Item and Brick Blocks_151: 3672377441670626779
+      Item and Brick Blocks_152: -8789555351635442000
+      Item and Brick Blocks_153: 2060853746387531079
+      Item and Brick Blocks_154: -8158926544269113094
+      Item and Brick Blocks_155: -3548182169496896507
+      Item and Brick Blocks_156: 3203339907150937555
+      Item and Brick Blocks_157: 3481783506719102336
+      Item and Brick Blocks_158: 2847138102138238320
+      Item and Brick Blocks_159: 3760272284468223510
+      Item and Brick Blocks_16: -6791846175066601581
+      Item and Brick Blocks_160: 3906557282207976819
+      Item and Brick Blocks_161: 2639296657026521391
+      Item and Brick Blocks_162: 3470047509912013939
+      Item and Brick Blocks_163: 6469285610877479792
+      Item and Brick Blocks_164: 5395482755853316522
+      Item and Brick Blocks_165: -7158777732739704649
+      Item and Brick Blocks_166: -7265494673371784973
+      Item and Brick Blocks_167: 8149983766322243904
+      Item and Brick Blocks_168: 1965477380420983563
+      Item and Brick Blocks_169: -2664652555054486539
+      Item and Brick Blocks_17: -9012827781932519559
+      Item and Brick Blocks_170: 231010928780905113
+      Item and Brick Blocks_171: 78396670600699376
+      Item and Brick Blocks_172: 824966697213282479
+      Item and Brick Blocks_173: -4341174701729217383
+      Item and Brick Blocks_174: 3062232554603866194
+      Item and Brick Blocks_175: -8029642669872469023
+      Item and Brick Blocks_176: -7713719118855229466
+      Item and Brick Blocks_177: -4903194079282763205
+      Item and Brick Blocks_178: 7329165745097909117
+      Item and Brick Blocks_179: 8945319642410036451
+      Item and Brick Blocks_18: 3302727920087788745
+      Item and Brick Blocks_180: -16653521060034263
+      Item and Brick Blocks_181: -4959969259407816471
+      Item and Brick Blocks_182: -2332883454071185019
+      Item and Brick Blocks_183: -3082924499966980725
+      Item and Brick Blocks_184: 1178907692450288059
+      Item and Brick Blocks_185: 7430891085649669512
+      Item and Brick Blocks_186: 7836988048296547397
+      Item and Brick Blocks_187: -8902672831224037681
+      Item and Brick Blocks_188: -4314050526361205888
+      Item and Brick Blocks_189: -153453575811474982
+      Item and Brick Blocks_19: 5410230483244706251
+      Item and Brick Blocks_190: -6750014925004443221
+      Item and Brick Blocks_191: -7433479316508533533
+      Item and Brick Blocks_192: -4923234077953915616
+      Item and Brick Blocks_193: -4949656873701608348
+      Item and Brick Blocks_194: 36138199177438651
+      Item and Brick Blocks_195: 4438114307739630803
+      Item and Brick Blocks_196: -2272743372138192364
+      Item and Brick Blocks_197: 5629522670497566633
+      Item and Brick Blocks_198: -4074974247132816905
+      Item and Brick Blocks_199: -4420378091470042692
+      Item and Brick Blocks_2: 798683950230004909
+      Item and Brick Blocks_20: 1922061527034805647
+      Item and Brick Blocks_200: 7738523088076090118
+      Item and Brick Blocks_201: -7204601368814423666
+      Item and Brick Blocks_202: 8347557605366164362
+      Item and Brick Blocks_203: -1580580817804036425
+      Item and Brick Blocks_204: 5965988201894495927
+      Item and Brick Blocks_205: 5785064490680186184
+      Item and Brick Blocks_206: 7664658259874175140
+      Item and Brick Blocks_207: 2055543321835533690
+      Item and Brick Blocks_208: 1467634198364549318
+      Item and Brick Blocks_209: -3591744734982997282
+      Item and Brick Blocks_21: -7387910031934626259
+      Item and Brick Blocks_210: 5255874480615360613
+      Item and Brick Blocks_211: -3484586536916488946
+      Item and Brick Blocks_212: 8608325976102936121
+      Item and Brick Blocks_213: -1529042579298276944
+      Item and Brick Blocks_214: -77689373615031330
+      Item and Brick Blocks_215: 6197833513625007596
+      Item and Brick Blocks_216: 5137806192443129162
+      Item and Brick Blocks_217: -7100376151544785365
+      Item and Brick Blocks_218: -4663093746077910299
+      Item and Brick Blocks_219: -5296647519551549114
+      Item and Brick Blocks_22: -1035768827634609160
+      Item and Brick Blocks_220: -6409668529169093098
+      Item and Brick Blocks_221: -2070427672245154970
+      Item and Brick Blocks_222: -276298053576771514
+      Item and Brick Blocks_223: 3344180340488585769
+      Item and Brick Blocks_224: -5232661693342989081
+      Item and Brick Blocks_225: 2042591242038797661
+      Item and Brick Blocks_226: -4959796074055457082
+      Item and Brick Blocks_227: 7762235829907105756
+      Item and Brick Blocks_228: -7437172070027650841
+      Item and Brick Blocks_229: 4406344232792201435
+      Item and Brick Blocks_23: 3172658123465139632
+      Item and Brick Blocks_230: -3330297322068990034
+      Item and Brick Blocks_231: 7194123542316498861
+      Item and Brick Blocks_232: -5641076595180224468
+      Item and Brick Blocks_233: -127333704792782480
+      Item and Brick Blocks_234: 5052312269377493901
+      Item and Brick Blocks_235: -8872911474587549031
+      Item and Brick Blocks_236: 757862311400426589
+      Item and Brick Blocks_24: -628922713265745688
+      Item and Brick Blocks_25: 2476989424580535804
+      Item and Brick Blocks_26: -534348060071811595
+      Item and Brick Blocks_27: 4292097744653286211
+      Item and Brick Blocks_28: 8076437393451981862
+      Item and Brick Blocks_29: -5026284411875620574
+      Item and Brick Blocks_3: 7144642905615291250
+      Item and Brick Blocks_30: 4465071686492809288
+      Item and Brick Blocks_31: -6873516330155442742
+      Item and Brick Blocks_32: 2275538088536278410
+      Item and Brick Blocks_33: -3897672282921788314
+      Item and Brick Blocks_34: -4448851068177972818
+      Item and Brick Blocks_35: -3911201043354302200
+      Item and Brick Blocks_36: -4262383887188300798
+      Item and Brick Blocks_37: 6946125151653489218
+      Item and Brick Blocks_38: -8671076635784309585
+      Item and Brick Blocks_39: -7618080823982457790
+      Item and Brick Blocks_4: 8672460215593545328
+      Item and Brick Blocks_40: 4595886982056607958
+      Item and Brick Blocks_41: -1600844881074772062
+      Item and Brick Blocks_42: 4403945709234527324
+      Item and Brick Blocks_43: -2518386687177098346
+      Item and Brick Blocks_44: -884365630559566205
+      Item and Brick Blocks_45: -2788822390801217142
+      Item and Brick Blocks_46: -4295461947493285355
+      Item and Brick Blocks_47: -492961578820033204
+      Item and Brick Blocks_48: -4253814992263192397
+      Item and Brick Blocks_49: -697994696419163772
+      Item and Brick Blocks_5: -7179293920847216888
+      Item and Brick Blocks_50: 1550260289022210392
+      Item and Brick Blocks_51: 7519326986576749051
+      Item and Brick Blocks_52: -9026103718835171705
+      Item and Brick Blocks_53: -8976767547769616279
+      Item and Brick Blocks_54: 4607818907372565399
+      Item and Brick Blocks_55: -4096947193657472008
+      Item and Brick Blocks_56: 7343798629869388579
+      Item and Brick Blocks_57: -2630617448633703236
+      Item and Brick Blocks_58: 2624984229769333865
+      Item and Brick Blocks_59: -6318977887868882374
+      Item and Brick Blocks_6: -6913244777769508685
+      Item and Brick Blocks_60: -1062047043324031535
+      Item and Brick Blocks_61: 3360962238966553425
+      Item and Brick Blocks_62: 1397818552767925833
+      Item and Brick Blocks_63: -3231773242929149907
+      Item and Brick Blocks_64: -5439360442039406573
+      Item and Brick Blocks_65: 4225091672100257451
+      Item and Brick Blocks_66: 5486970150068009919
+      Item and Brick Blocks_67: 6567546749941635441
+      Item and Brick Blocks_68: -8506913756521214154
+      Item and Brick Blocks_69: -6786605126431103722
+      Item and Brick Blocks_7: 4356638502421757526
+      Item and Brick Blocks_70: -3169368975818362685
+      Item and Brick Blocks_71: -4721031306037507842
+      Item and Brick Blocks_72: 6257692731726994239
+      Item and Brick Blocks_73: -2522338146779732893
+      Item and Brick Blocks_74: -5632241387940943455
+      Item and Brick Blocks_75: -6999330239554556504
+      Item and Brick Blocks_76: -7001398377459700139
+      Item and Brick Blocks_77: 3828049568059894504
+      Item and Brick Blocks_78: 4706230544707723253
+      Item and Brick Blocks_79: 8136337048395625101
+      Item and Brick Blocks_8: 3717653432941269286
+      Item and Brick Blocks_80: -3544212004756328513
+      Item and Brick Blocks_81: 5125064942171521983
+      Item and Brick Blocks_82: 6592229073888565368
+      Item and Brick Blocks_83: 19156075489896609
+      Item and Brick Blocks_84: -7055998558060911184
+      Item and Brick Blocks_85: -6799914558769780748
+      Item and Brick Blocks_86: 6062085488802848547
+      Item and Brick Blocks_87: 4651901776741985179
+      Item and Brick Blocks_88: -1314585286963718039
+      Item and Brick Blocks_89: 4438228625775327027
+      Item and Brick Blocks_9: -1713919740458875494
+      Item and Brick Blocks_90: -7036655535036365330
+      Item and Brick Blocks_91: -7085821954127702795
+      Item and Brick Blocks_92: -2426982403475267004
+      Item and Brick Blocks_93: 8697782808126738820
+      Item and Brick Blocks_94: 4037184786889651872
+      Item and Brick Blocks_95: 2014712759707330788
+      Item and Brick Blocks_96: -2425126639130826247
+      Item and Brick Blocks_97: -5729999032973201162
+      Item and Brick Blocks_98: -5040256133870152692
+      Item and Brick Blocks_99: 4955673000778710325
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

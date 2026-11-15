@@ -1,0 +1,3406 @@
+fileFormatVersion: 2
+guid: 41cf2ffdbee9b5244a71c2ff1cdb0662
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5665603703198334654
+    second: Enemies & Bosses_0
+  - first:
+      213: -3677130104092000292
+    second: Enemies & Bosses_1
+  - first:
+      213: -6732095269657428271
+    second: Enemies & Bosses_2
+  - first:
+      213: -8127278185508520517
+    second: Enemies & Bosses_3
+  - first:
+      213: 3725914548176904715
+    second: Enemies & Bosses_4
+  - first:
+      213: 2885971822894527635
+    second: Enemies & Bosses_5
+  - first:
+      213: 3590174261732003434
+    second: Enemies & Bosses_6
+  - first:
+      213: 1600405108149609685
+    second: Enemies & Bosses_7
+  - first:
+      213: 5851395083720133736
+    second: Enemies & Bosses_8
+  - first:
+      213: 5339496507552309257
+    second: Enemies & Bosses_9
+  - first:
+      213: -4987521486865890235
+    second: Enemies & Bosses_10
+  - first:
+      213: 8218063389074734248
+    second: Enemies & Bosses_11
+  - first:
+      213: -7091093875099453031
+    second: Enemies & Bosses_12
+  - first:
+      213: 2790648809330751662
+    second: Enemies & Bosses_13
+  - first:
+      213: -8321249376189108094
+    second: Enemies & Bosses_14
+  - first:
+      213: 470223675873772129
+    second: Enemies & Bosses_15
+  - first:
+      213: 5589524641891375032
+    second: Enemies & Bosses_16
+  - first:
+      213: -5623426426435326318
+    second: Enemies & Bosses_17
+  - first:
+      213: 8463437926611366149
+    second: Enemies & Bosses_18
+  - first:
+      213: 3940834733855909614
+    second: Enemies & Bosses_19
+  - first:
+      213: 7836743824008860511
+    second: Enemies & Bosses_20
+  - first:
+      213: 5550437288365815683
+    second: Enemies & Bosses_21
+  - first:
+      213: -5074358472694555389
+    second: Enemies & Bosses_22
+  - first:
+      213: 3322665774860074406
+    second: Enemies & Bosses_23
+  - first:
+      213: -528943031929771723
+    second: Enemies & Bosses_24
+  - first:
+      213: 1691252424010963080
+    second: Enemies & Bosses_25
+  - first:
+      213: 9080474030652760351
+    second: Enemies & Bosses_26
+  - first:
+      213: -1102123716925185090
+    second: Enemies & Bosses_27
+  - first:
+      213: -4802820724912260366
+    second: Enemies & Bosses_28
+  - first:
+      213: 4670813196751601886
+    second: Enemies & Bosses_29
+  - first:
+      213: -4435688681214879224
+    second: Enemies & Bosses_30
+  - first:
+      213: 4635021956725165097
+    second: Enemies & Bosses_31
+  - first:
+      213: -3581339534658771056
+    second: Enemies & Bosses_32
+  - first:
+      213: -4906168823558971665
+    second: Enemies & Bosses_33
+  - first:
+      213: -3035780874276210037
+    second: Enemies & Bosses_34
+  - first:
+      213: -6032126076663475570
+    second: Enemies & Bosses_35
+  - first:
+      213: -2685129731555451194
+    second: Enemies & Bosses_36
+  - first:
+      213: 4853203448551372666
+    second: Enemies & Bosses_37
+  - first:
+      213: -5299864940716277781
+    second: Enemies & Bosses_38
+  - first:
+      213: -5408494871249443162
+    second: Enemies & Bosses_39
+  - first:
+      213: 5441651687067573815
+    second: Enemies & Bosses_40
+  - first:
+      213: 9196749041968109669
+    second: Enemies & Bosses_41
+  - first:
+      213: 8799121522710254540
+    second: Enemies & Bosses_42
+  - first:
+      213: 8204068373194354073
+    second: Enemies & Bosses_43
+  - first:
+      213: 8154513032555483961
+    second: Enemies & Bosses_44
+  - first:
+      213: -3201163336584583792
+    second: Enemies & Bosses_45
+  - first:
+      213: 8518219624774331300
+    second: Enemies & Bosses_46
+  - first:
+      213: -2684217166640831388
+    second: Enemies & Bosses_47
+  - first:
+      213: -4312458103982370996
+    second: Enemies & Bosses_48
+  - first:
+      213: -9187111575191862229
+    second: Enemies & Bosses_49
+  - first:
+      213: -8011133394273528803
+    second: Enemies & Bosses_50
+  - first:
+      213: 3401961805613153768
+    second: Enemies & Bosses_51
+  - first:
+      213: 8018675925144620511
+    second: Enemies & Bosses_52
+  - first:
+      213: 4906531119905726423
+    second: Enemies & Bosses_53
+  - first:
+      213: 5014020598390862208
+    second: Enemies & Bosses_54
+  - first:
+      213: -2531295180731269606
+    second: Enemies & Bosses_55
+  - first:
+      213: -4626277389984354222
+    second: Enemies & Bosses_56
+  - first:
+      213: 5681558087686263563
+    second: Enemies & Bosses_57
+  - first:
+      213: 2552983987534845103
+    second: Enemies & Bosses_58
+  - first:
+      213: -1737180655163050511
+    second: Enemies & Bosses_59
+  - first:
+      213: 7014675081416231223
+    second: Enemies & Bosses_60
+  - first:
+      213: -5369371375671885436
+    second: Enemies & Bosses_61
+  - first:
+      213: 8243925467344149449
+    second: Enemies & Bosses_62
+  - first:
+      213: 1301389914798433959
+    second: Enemies & Bosses_63
+  - first:
+      213: 706450349378830423
+    second: Enemies & Bosses_64
+  - first:
+      213: -6933843478555970478
+    second: Enemies & Bosses_65
+  - first:
+      213: -8791730579624833053
+    second: Enemies & Bosses_66
+  - first:
+      213: -4860005806598370439
+    second: Enemies & Bosses_67
+  - first:
+      213: 524146067966130939
+    second: Enemies & Bosses_68
+  - first:
+      213: -754256176620099291
+    second: Enemies & Bosses_69
+  - first:
+      213: -5179148642813353741
+    second: Enemies & Bosses_70
+  - first:
+      213: 8363582192392333271
+    second: Enemies & Bosses_71
+  - first:
+      213: 7034627922156303901
+    second: Enemies & Bosses_72
+  - first:
+      213: -2860914254716673522
+    second: Enemies & Bosses_73
+  - first:
+      213: 3868188014674741227
+    second: Enemies & Bosses_74
+  - first:
+      213: 2428076550916083917
+    second: Enemies & Bosses_75
+  - first:
+      213: 252805618150813703
+    second: Enemies & Bosses_76
+  - first:
+      213: 3787889144662072572
+    second: Enemies & Bosses_77
+  - first:
+      213: -7205614137551587301
+    second: Enemies & Bosses_78
+  - first:
+      213: 2626229568964814742
+    second: Enemies & Bosses_79
+  - first:
+      213: 6383576314385840568
+    second: Enemies & Bosses_80
+  - first:
+      213: -2629267387633298184
+    second: Enemies & Bosses_81
+  - first:
+      213: 2979293344260982585
+    second: Enemies & Bosses_82
+  - first:
+      213: -1455855578007913914
+    second: Enemies & Bosses_83
+  - first:
+      213: -3139581660824432184
+    second: Enemies & Bosses_84
+  - first:
+      213: -4434960824936352394
+    second: Enemies & Bosses_85
+  - first:
+      213: 6611288580189061130
+    second: Enemies & Bosses_86
+  - first:
+      213: 7950114479751212764
+    second: Enemies & Bosses_87
+  - first:
+      213: 2570779806160377313
+    second: Enemies & Bosses_88
+  - first:
+      213: -3008524946076287971
+    second: Enemies & Bosses_89
+  - first:
+      213: 339096751657349296
+    second: Enemies & Bosses_90
+  - first:
+      213: 7306896531584829962
+    second: Enemies & Bosses_91
+  - first:
+      213: -2272970574792840433
+    second: Enemies & Bosses_92
+  - first:
+      213: -5018315013869046475
+    second: Enemies & Bosses_93
+  - first:
+      213: 1539485751355580335
+    second: Enemies & Bosses_94
+  - first:
+      213: -8688382622793770576
+    second: Enemies & Bosses_95
+  - first:
+      213: -1285348400579904684
+    second: Enemies & Bosses_96
+  - first:
+      213: 3913806373817086705
+    second: Enemies & Bosses_97
+  - first:
+      213: 6448018050581934450
+    second: Enemies & Bosses_98
+  - first:
+      213: -2553292183878548538
+    second: Enemies & Bosses_99
+  - first:
+      213: 5192460311636843593
+    second: Enemies & Bosses_100
+  - first:
+      213: 7282664095509366831
+    second: Enemies & Bosses_101
+  - first:
+      213: -6565391770067113586
+    second: Enemies & Bosses_102
+  - first:
+      213: 3355049616964867673
+    second: Enemies & Bosses_103
+  - first:
+      213: -418556877981083358
+    second: Enemies & Bosses_104
+  - first:
+      213: 9097342759901134685
+    second: Enemies & Bosses_105
+  - first:
+      213: 3025012349973994066
+    second: Enemies & Bosses_106
+  - first:
+      213: -4635241466877976589
+    second: Enemies & Bosses_107
+  - first:
+      213: -2704477529378047087
+    second: Enemies & Bosses_108
+  - first:
+      213: -3357000957657232074
+    second: Enemies & Bosses_109
+  - first:
+      213: -1141267175692877702
+    second: Enemies & Bosses_110
+  - first:
+      213: -6788162487738593207
+    second: Enemies & Bosses_111
+  - first:
+      213: -1699848645976212761
+    second: Enemies & Bosses_112
+  - first:
+      213: -3065745642910511962
+    second: Enemies & Bosses_113
+  - first:
+      213: -7298659184734080152
+    second: Enemies & Bosses_114
+  - first:
+      213: 3119041781968573521
+    second: Enemies & Bosses_115
+  - first:
+      213: 4599334041783069261
+    second: Enemies & Bosses_116
+  - first:
+      213: 4854381853944754001
+    second: Enemies & Bosses_117
+  - first:
+      213: -3472977210951061943
+    second: Enemies & Bosses_118
+  - first:
+      213: 1434414116649511937
+    second: Enemies & Bosses_119
+  - first:
+      213: -767177632736509814
+    second: Enemies & Bosses_120
+  - first:
+      213: -5367939215832468865
+    second: Enemies & Bosses_121
+  - first:
+      213: 8188527260328603998
+    second: Enemies & Bosses_122
+  - first:
+      213: 8456199860847594335
+    second: Enemies & Bosses_123
+  - first:
+      213: -3966395448271665207
+    second: Enemies & Bosses_124
+  - first:
+      213: 3240714438486249172
+    second: Enemies & Bosses_125
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Enemies & Bosses_0
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 95
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 241c9b8137bbf51b0800000000000000
+      internalID: -5665603703198334654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_1
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 95
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf73b017a538fcc0800000000000000
+      internalID: -3677130104092000292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_2
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 95
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1de3bf9350bc292a0800000000000000
+      internalID: -6732095269657428271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_3
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 95
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbdbbf9ec8b163f80800000000000000
+      internalID: -8127278185508520517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_4
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 95
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b026b837a8b15b330800000000000000
+      internalID: 3725914548176904715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_5
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 95
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3943a6715180d0820800000000000000
+      internalID: 2885971822894527635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_6
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 95
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e4940387cd2d130800000000000000
+      internalID: 3590174261732003434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_7
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 95
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d46aff67f7c53610800000000000000
+      internalID: 1600405108149609685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_8
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 95
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c0b9d93d4543150800000000000000
+      internalID: 5851395083720133736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_9
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 95
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9002814a8c3b91a40800000000000000
+      internalID: 5339496507552309257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_10
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 111
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5440bb9f1a3c8cab0800000000000000
+      internalID: -4987521486865890235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_11
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 115
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ac31777c1d6c0270800000000000000
+      internalID: 8218063389074734248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_12
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 95
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 999bfb9d0bf579d90800000000000000
+      internalID: -7091093875099453031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_13
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 103
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea8b60d7e406ab620800000000000000
+      internalID: 2790648809330751662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_14
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 95
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 280beccb7cbf48c80800000000000000
+      internalID: -8321249376189108094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_15
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 95
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1624f6d11f1968600800000000000000
+      internalID: 470223675873772129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_16
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 95
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b75a371c0bf19d40800000000000000
+      internalID: 5589524641891375032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_17
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 95
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e27c7957395f1b0800000000000000
+      internalID: -5623426426435326318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_18
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 95
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5013d3af3fb247570800000000000000
+      internalID: 8463437926611366149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_19
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 111
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee6a00e9f48a0b630800000000000000
+      internalID: 3940834733855909614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_20
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 95
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f53d8c1bcf4b1cc60800000000000000
+      internalID: 7836743824008860511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_21
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 95
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38770296e4d170d40800000000000000
+      internalID: 5550437288365815683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_22
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 95
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30d1c0caad14499b0800000000000000
+      internalID: -5074358472694555389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_23
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 96
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6adf1e10bea7c1e20800000000000000
+      internalID: 3322665774860074406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_24
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 95
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 539686b6d11d8a8f0800000000000000
+      internalID: -528943031929771723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_25
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 99
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88811b67e19887710800000000000000
+      internalID: 1691252424010963080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_26
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 95
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f11a73d3503540e70800000000000000
+      internalID: 9080474030652760351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_27
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 95
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb3242a915874b0f0800000000000000
+      internalID: -1102123716925185090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_28
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 95
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fa78b34ff3f85db0800000000000000
+      internalID: -4802820724912260366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_29
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 95
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed0069cfadf02d040800000000000000
+      internalID: 4670813196751601886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_30
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 95
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a57fd45a44172c0800000000000000
+      internalID: -4435688681214879224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_31
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 96
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92c4db889e7e25040800000000000000
+      internalID: 4635021956725165097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_32
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 95
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 097e9900ba68c4ec0800000000000000
+      internalID: -3581339534658771056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_33
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 95
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feedbafe279c9ebb0800000000000000
+      internalID: -4906168823558971665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_34
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 63
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8a77dc016dbed5d0800000000000000
+      internalID: -3035780874276210037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_35
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 63
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e825a18fa45994ca0800000000000000
+      internalID: -6032126076663475570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_36
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 63
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ce1cce4cb08cbad0800000000000000
+      internalID: -2685129731555451194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_37
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 63
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a77fa95b2da0a5340800000000000000
+      internalID: 4853203448551372666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_38
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 63
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef3f039ae81376b0800000000000000
+      internalID: -5299864940716277781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_39
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 63
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a6a7ade19a21f4b0800000000000000
+      internalID: -5408494871249443162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_40
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 63
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73e5117d061a48b40800000000000000
+      internalID: 5441651687067573815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_41
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 63
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5685ce6f68a61af70800000000000000
+      internalID: 9196749041968109669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_42
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 63
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc393a8b762cc1a70800000000000000
+      internalID: 8799121522710254540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_43
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 63
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99d2449e7b4bad170800000000000000
+      internalID: 8204068373194354073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_44
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 79
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93353cd0666aa2170800000000000000
+      internalID: 8154513032555483961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_45
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 83
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0952fd6e7ee2393d0800000000000000
+      internalID: -3201163336584583792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_46
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 63
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ab6f650e9bc63670800000000000000
+      internalID: 8518219624774331300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_47
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 71
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4642e5265bebfbad0800000000000000
+      internalID: -2684217166640831388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_48
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 63
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f406be3321724c0800000000000000
+      internalID: -4312458103982370996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_49
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 63
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b244fc0a2b2d08080800000000000000
+      internalID: -9187111575191862229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_50
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 63
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d149e0a6f9cb2d090800000000000000
+      internalID: -8011133394273528803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_51
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 63
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8edb403ec32363f20800000000000000
+      internalID: 3401961805613153768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_52
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 63
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fddc837e44f084f60800000000000000
+      internalID: 8018675925144620511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_53
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 63
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df5161ce00871440800000000000000
+      internalID: 4906531119905726423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_54
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 63
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08134973b21659540800000000000000
+      internalID: 5014020598390862208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_55
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 63
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1ebadac1780fdcd0800000000000000
+      internalID: -2531295180731269606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_56
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 64
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 250bf8199392ccfb0800000000000000
+      internalID: -4626277389984354222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_57
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 63
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0399438af2f8de40800000000000000
+      internalID: 5681558087686263563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_58
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 67
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa4564e09650e6320800000000000000
+      internalID: 2552983987534845103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_59
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 63
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5735ae56b44e7e0800000000000000
+      internalID: -1737180655163050511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_60
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 63
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 739499a32d1295160800000000000000
+      internalID: 7014675081416231223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_61
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 63
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4814de59e292c75b0800000000000000
+      internalID: -5369371375671885436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_62
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 63
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb18dbc88e486270800000000000000
+      internalID: 8243925467344149449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_63
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 63
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a626d18b377f0210800000000000000
+      internalID: 1301389914798433959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_64
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 64
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7500d2e89d0ddc900800000000000000
+      internalID: 706450349378830423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_65
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 63
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2543384e71a06cf90800000000000000
+      internalID: -6933843478555970478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_66
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 63
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3efc5805e9f7df580800000000000000
+      internalID: -8791730579624833053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_67
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 31
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97b4e53e77acd8cb0800000000000000
+      internalID: -4860005806598370439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_68
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 31
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfaf98f5214264700800000000000000
+      internalID: 524146067966130939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_69
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 31
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5292aeae0085885f0800000000000000
+      internalID: -754256176620099291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_70
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 31
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f0e92aefb7ff18b0800000000000000
+      internalID: -5179148642813353741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_71
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 31
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d7e35b11b9611470800000000000000
+      internalID: 8363582192392333271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_72
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 31
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d16bb2bf2d400a160800000000000000
+      internalID: 7034627922156303901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_73
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 47
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e02e2c2a4adfb48d0800000000000000
+      internalID: -2860914254716673522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_74
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 51
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be78c1b31809ea530800000000000000
+      internalID: 3868188014674741227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_75
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 39
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc01fc032c242b120800000000000000
+      internalID: 2428076550916083917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_76
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 31
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7003a1bce55228300800000000000000
+      internalID: 252805618150813703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_77
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 31
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfc1424ab19419430800000000000000
+      internalID: 3787889144662072572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_78
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 31
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1874be6e14800c90800000000000000
+      internalID: -7205614137551587301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_79
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 31
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69766cce0ed327420800000000000000
+      internalID: 2626229568964814742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_80
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 32
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b9b09716d4079850800000000000000
+      internalID: 6383576314385840568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_81
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 31
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f4199ccd37f28bd0800000000000000
+      internalID: -2629267387633298184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_82
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 35
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9378c5af283985920800000000000000
+      internalID: 2979293344260982585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_83
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 31
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64a3194b013cbcbe0800000000000000
+      internalID: -1455855578007913914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_84
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 31
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c19a3b1d17fd64d0800000000000000
+      internalID: -3139581660824432184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_85
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 31
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67535ec80aad372c0800000000000000
+      internalID: -4434960824936352394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_86
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 31
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0004c18fe300cb50800000000000000
+      internalID: 6611288580189061130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_87
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 31
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdea2417ffa745e60800000000000000
+      internalID: 7950114479751212764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_88
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 31
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e5dfe5fc9e3da320800000000000000
+      internalID: 2570779806160377313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_89
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 32
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1cb83b50829f36d0800000000000000
+      internalID: -3008524946076287971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_90
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 31
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b07603f2b6b4b400800000000000000
+      internalID: 339096751657349296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_91
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 31
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0ac5af8eaf476560800000000000000
+      internalID: 7306896531584829962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_92
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 31
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0bae801e49c470e0800000000000000
+      internalID: -2272970574792840433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_93
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 0
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5357353451d5b5ab0800000000000000
+      internalID: -5018315013869046475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_94
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 0
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf1352622a5d5510800000000000000
+      internalID: 1539485751355580335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_95
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 0
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b953bf990aac6780800000000000000
+      internalID: -8688382622793770576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_96
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 0
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b71d29076892ee0800000000000000
+      internalID: -1285348400579904684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_97
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 0
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f2f6072922a05630800000000000000
+      internalID: 3913806373817086705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_98
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 0
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2713e320146fb7950800000000000000
+      internalID: 6448018050581934450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_99
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 0
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c343246942e09cd0800000000000000
+      internalID: -2553292183878548538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_100
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 0
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c9d6184235f0840800000000000000
+      internalID: 5192460311636843593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_101
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 0
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f28c35fd868311560800000000000000
+      internalID: 7282664095509366831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_102
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 0
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8960e558fa03e4a0800000000000000
+      internalID: -6565391770067113586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_103
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 15
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956500fc9d78f8e20800000000000000
+      internalID: 3355049616964867673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_104
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 19
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22914a1bcbcf03af0800000000000000
+      internalID: -418556877981083358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_105
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 0
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5ff0e35a01404e70800000000000000
+      internalID: 9097342759901134685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_106
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 7
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25a9e5184b00bf920800000000000000
+      internalID: 3025012349973994066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_107
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 0
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ffd396c1705cafb0800000000000000
+      internalID: -4635241466877976589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_108
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 0
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b35661404c77ad0800000000000000
+      internalID: -2704477529378047087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_109
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63dc1384a698961d0800000000000000
+      internalID: -3357000957657232074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_110
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 0
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a704307ec876920f0800000000000000
+      internalID: -1141267175692877702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_111
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 0
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94095b0ce2a9bc1a0800000000000000
+      internalID: -6788162487738593207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_112
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 0
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eab8a4a9ace868e0800000000000000
+      internalID: -1699848645976212761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_113
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 0
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac0e9ea4984475d0800000000000000
+      internalID: -3065745642910511962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_114
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 0
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86378453424f5ba90800000000000000
+      internalID: -7298659184734080152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_115
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 0
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15496dda9ff094b20800000000000000
+      internalID: 3119041781968573521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_116
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 0
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a67d351fd14df30800000000000000
+      internalID: 4599334041783069261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_117
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 3
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15faa78939a3e5340800000000000000
+      internalID: 4854381853944754001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_118
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 0
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e2c3490a18dcfc0800000000000000
+      internalID: -3472977210951061943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_119
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 0
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c23bb0a0018e310800000000000000
+      internalID: 1434414116649511937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_120
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 0
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a808d19f1007a55f0800000000000000
+      internalID: -767177632736509814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_121
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 0
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f72ba6849bf3185b0800000000000000
+      internalID: -5367939215832468865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_122
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 0
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e513d79982e73a170800000000000000
+      internalID: 8188527260328603998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_123
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 0
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b478778f47a5570800000000000000
+      internalID: 8456199860847594335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_124
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 0
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c78a0bca5884f8c0800000000000000
+      internalID: -3966395448271665207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies & Bosses_125
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 0
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dec37c9c9459fc20800000000000000
+      internalID: 3240714438486249172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Enemies & Bosses_0: -5665603703198334654
+      Enemies & Bosses_1: -3677130104092000292
+      Enemies & Bosses_10: -4987521486865890235
+      Enemies & Bosses_100: 5192460311636843593
+      Enemies & Bosses_101: 7282664095509366831
+      Enemies & Bosses_102: -6565391770067113586
+      Enemies & Bosses_103: 3355049616964867673
+      Enemies & Bosses_104: -418556877981083358
+      Enemies & Bosses_105: 9097342759901134685
+      Enemies & Bosses_106: 3025012349973994066
+      Enemies & Bosses_107: -4635241466877976589
+      Enemies & Bosses_108: -2704477529378047087
+      Enemies & Bosses_109: -3357000957657232074
+      Enemies & Bosses_11: 8218063389074734248
+      Enemies & Bosses_110: -1141267175692877702
+      Enemies & Bosses_111: -6788162487738593207
+      Enemies & Bosses_112: -1699848645976212761
+      Enemies & Bosses_113: -3065745642910511962
+      Enemies & Bosses_114: -7298659184734080152
+      Enemies & Bosses_115: 3119041781968573521
+      Enemies & Bosses_116: 4599334041783069261
+      Enemies & Bosses_117: 4854381853944754001
+      Enemies & Bosses_118: -3472977210951061943
+      Enemies & Bosses_119: 1434414116649511937
+      Enemies & Bosses_12: -7091093875099453031
+      Enemies & Bosses_120: -767177632736509814
+      Enemies & Bosses_121: -5367939215832468865
+      Enemies & Bosses_122: 8188527260328603998
+      Enemies & Bosses_123: 8456199860847594335
+      Enemies & Bosses_124: -3966395448271665207
+      Enemies & Bosses_125: 3240714438486249172
+      Enemies & Bosses_13: 2790648809330751662
+      Enemies & Bosses_14: -8321249376189108094
+      Enemies & Bosses_15: 470223675873772129
+      Enemies & Bosses_16: 5589524641891375032
+      Enemies & Bosses_17: -5623426426435326318
+      Enemies & Bosses_18: 8463437926611366149
+      Enemies & Bosses_19: 3940834733855909614
+      Enemies & Bosses_2: -6732095269657428271
+      Enemies & Bosses_20: 7836743824008860511
+      Enemies & Bosses_21: 5550437288365815683
+      Enemies & Bosses_22: -5074358472694555389
+      Enemies & Bosses_23: 3322665774860074406
+      Enemies & Bosses_24: -528943031929771723
+      Enemies & Bosses_25: 1691252424010963080
+      Enemies & Bosses_26: 9080474030652760351
+      Enemies & Bosses_27: -1102123716925185090
+      Enemies & Bosses_28: -4802820724912260366
+      Enemies & Bosses_29: 4670813196751601886
+      Enemies & Bosses_3: -8127278185508520517
+      Enemies & Bosses_30: -4435688681214879224
+      Enemies & Bosses_31: 4635021956725165097
+      Enemies & Bosses_32: -3581339534658771056
+      Enemies & Bosses_33: -4906168823558971665
+      Enemies & Bosses_34: -3035780874276210037
+      Enemies & Bosses_35: -6032126076663475570
+      Enemies & Bosses_36: -2685129731555451194
+      Enemies & Bosses_37: 4853203448551372666
+      Enemies & Bosses_38: -5299864940716277781
+      Enemies & Bosses_39: -5408494871249443162
+      Enemies & Bosses_4: 3725914548176904715
+      Enemies & Bosses_40: 5441651687067573815
+      Enemies & Bosses_41: 9196749041968109669
+      Enemies & Bosses_42: 8799121522710254540
+      Enemies & Bosses_43: 8204068373194354073
+      Enemies & Bosses_44: 8154513032555483961
+      Enemies & Bosses_45: -3201163336584583792
+      Enemies & Bosses_46: 8518219624774331300
+      Enemies & Bosses_47: -2684217166640831388
+      Enemies & Bosses_48: -4312458103982370996
+      Enemies & Bosses_49: -9187111575191862229
+      Enemies & Bosses_5: 2885971822894527635
+      Enemies & Bosses_50: -8011133394273528803
+      Enemies & Bosses_51: 3401961805613153768
+      Enemies & Bosses_52: 8018675925144620511
+      Enemies & Bosses_53: 4906531119905726423
+      Enemies & Bosses_54: 5014020598390862208
+      Enemies & Bosses_55: -2531295180731269606
+      Enemies & Bosses_56: -4626277389984354222
+      Enemies & Bosses_57: 5681558087686263563
+      Enemies & Bosses_58: 2552983987534845103
+      Enemies & Bosses_59: -1737180655163050511
+      Enemies & Bosses_6: 3590174261732003434
+      Enemies & Bosses_60: 7014675081416231223
+      Enemies & Bosses_61: -5369371375671885436
+      Enemies & Bosses_62: 8243925467344149449
+      Enemies & Bosses_63: 1301389914798433959
+      Enemies & Bosses_64: 706450349378830423
+      Enemies & Bosses_65: -6933843478555970478
+      Enemies & Bosses_66: -8791730579624833053
+      Enemies & Bosses_67: -4860005806598370439
+      Enemies & Bosses_68: 524146067966130939
+      Enemies & Bosses_69: -754256176620099291
+      Enemies & Bosses_7: 1600405108149609685
+      Enemies & Bosses_70: -5179148642813353741
+      Enemies & Bosses_71: 8363582192392333271
+      Enemies & Bosses_72: 7034627922156303901
+      Enemies & Bosses_73: -2860914254716673522
+      Enemies & Bosses_74: 3868188014674741227
+      Enemies & Bosses_75: 2428076550916083917
+      Enemies & Bosses_76: 252805618150813703
+      Enemies & Bosses_77: 3787889144662072572
+      Enemies & Bosses_78: -7205614137551587301
+      Enemies & Bosses_79: 2626229568964814742
+      Enemies & Bosses_8: 5851395083720133736
+      Enemies & Bosses_80: 6383576314385840568
+      Enemies & Bosses_81: -2629267387633298184
+      Enemies & Bosses_82: 2979293344260982585
+      Enemies & Bosses_83: -1455855578007913914
+      Enemies & Bosses_84: -3139581660824432184
+      Enemies & Bosses_85: -4434960824936352394
+      Enemies & Bosses_86: 6611288580189061130
+      Enemies & Bosses_87: 7950114479751212764
+      Enemies & Bosses_88: 2570779806160377313
+      Enemies & Bosses_89: -3008524946076287971
+      Enemies & Bosses_9: 5339496507552309257
+      Enemies & Bosses_90: 339096751657349296
+      Enemies & Bosses_91: 7306896531584829962
+      Enemies & Bosses_92: -2272970574792840433
+      Enemies & Bosses_93: -5018315013869046475
+      Enemies & Bosses_94: 1539485751355580335
+      Enemies & Bosses_95: -8688382622793770576
+      Enemies & Bosses_96: -1285348400579904684
+      Enemies & Bosses_97: 3913806373817086705
+      Enemies & Bosses_98: 6448018050581934450
+      Enemies & Bosses_99: -2553292183878548538
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
